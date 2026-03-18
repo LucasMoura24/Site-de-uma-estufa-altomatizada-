@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estufa Automatizada</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(180deg, #38ff59, #4fa1ff);
+            color: #222;
+            text-align: center;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        header {
+            background-color: #2ecc71;
+            color: white;
+            padding: 20px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.8rem;
+            letter-spacing: 1px;
+            text-shadow: 5px 5px 3px #000000;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .valor {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+            width: 250px;
+            padding: 15px 0;
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        .valor label {
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .valor input {
+            width: 80%;
+            padding: 6px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 1rem;
+            text-align: center;
+        }
+
+        p {
+            color: white;
+            font-weight: bold;
+            font-size: 40px;
+            margin-bottom: 10px;
+            text-shadow: 5px 5px 3px rgb(0, 0, 0);
+        }
+
+        footer {
+            background-color: #4fa1ff;
+            color: white;
+            padding: 20px 0;
+            font-size: 1rem;
+            box-shadow: 0 -2px 5px rgba(0,0,0,0.15);
+        }
+
+        table {
+            margin: 0 auto;
+            border-collapse: collapse;
+            width: 85%;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        td {
+            padding: 10px 15px;
+            border: 1px solid rgba(255,255,255,0.3);
+            font-weight: bold;
+            color: #fff;
+        }
+
+        td:first-child {
+            border-left: none;
+        }
+
+        td:last-child {
+            border-right: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Estufa Automatizada</h1>
+    </header>
+
+    <main>
+        <div class="valor">
+            <label for="luminosidade">Luminosidade:</label>
+            <input type="number" id="luminosidade" name="luminosidade" min="0" value="0">
+        </div>
+
+        <div class="valor">
+            <label for="temperatura">Temperatura (°C):</label>
+            <input type="number" id="temperatura" name="temperatura" min="-100" value="0">
+        </div>
+
+        <div class="valor">
+            <label for="umidade">Umidade (%):</label>
+            <input type="number" id="umidade" name="umidade" min="0" value="0">
+        </div>
+    </main>
+
+    <p>Valores de Referência</p>
+
+    <footer>
+        <table>
+            <tr>
+                <td>🌡️ Temperatura: 18 - 28°C</td>
+                <td>💧 Umidade: 50 - 70%</td>
+                <td>☀️ Luminosidade: 30.000 - 70.000 Lux</td>
+            </tr>
+        </table>
+    </footer>
+</body>
+</html>
